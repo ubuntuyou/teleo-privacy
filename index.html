@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Teleo-phone — Privacy Policy</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+         max-width: 44rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; color: #1a1a1a;
+         line-height: 1.6; }
+  h1 { font-size: 1.6rem; margin-bottom: 0.25rem; }
+  h2 { font-size: 1.15rem; margin-top: 2rem; }
+  .updated { color: #555; font-size: 0.9rem; margin-top: 0; }
+  code { background: #f2f2f2; padding: 0.1em 0.3em; border-radius: 3px; font-size: 0.9em; }
+  ul { padding-left: 1.4rem; }
+</style>
+</head>
+<body>
+
+<h1>Teleo-phone Privacy Policy</h1>
+<p class="updated">Applies to the Android app <code>com.teleopath.phone</code> · Last updated: July 2, 2026</p>
+
+<p>Teleo-phone is an SSH client. It connects your device directly to servers that you
+configure. It has no user accounts, no analytics, no advertising, and no third-party
+data-collection SDKs.</p>
+
+<h2>Data stored on your device</h2>
+<p>Everything you enter into the app stays on your device:</p>
+<ul>
+  <li><strong>Connection profiles</strong> — hostnames, usernames, ports, and related settings.</li>
+  <li><strong>Passwords and SSH private keys</strong> — stored in a local database, encrypted with
+      a key held in the Android Keystore. They are never transmitted to us or to any third party;
+      they are used only to authenticate to the servers you configure.</li>
+  <li><strong>Known host keys, saved commands (snippets), and app preferences.</strong></li>
+</ul>
+<p>This data is never uploaded anywhere. Uninstalling the app deletes it.</p>
+
+<h2>Network traffic</h2>
+<p>SSH and SFTP traffic goes directly from your device to the servers you configure, encrypted
+by the SSH protocol. We do not operate, proxy, or observe any part of that connection.</p>
+
+<h2>Crash reports</h2>
+<p>If the app crashes, a crash report is sent to a server operated by the developer so the bug
+can be fixed. A crash report contains:</p>
+<ul>
+  <li>the stack trace of the crash,</li>
+  <li>app version, Android version, and device brand/model,</li>
+  <li>timestamps of the crash and app start,</li>
+  <li>a random UUID generated per app installation, used only to de-duplicate reports. It is not
+      a device identifier and cannot be linked to you.</li>
+</ul>
+<p>Crash reports never include your hostnames, usernames, passwords, keys, terminal contents,
+system logs, or any hardware identifier. Each report is end-to-end encrypted on your device
+before transmission and can be decrypted only by the developer. Reports are retained only as
+long as needed to diagnose the crash and are then deleted.</p>
+
+<h2>Clipboard</h2>
+<p>The app reads the clipboard only when you paste, and writes to it only when you copy —
+including copy requests made by programs on your own server through the standard terminal
+protocol (OSC 52). Clipboard contents are never collected or transmitted, except that pasting
+into a terminal sends the pasted text to the server you are connected to, as you'd expect.</p>
+
+<h2>Biometrics</h2>
+<p>The optional app lock uses Android's BiometricPrompt. Biometric data is handled entirely by
+the operating system; the app never sees or stores it.</p>
+
+<h2>Children</h2>
+<p>Teleo-phone is a developer/administrator tool and is not directed at children under 13.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the updated version will be posted at this address with a new
+"last updated" date.</p>
+
+<h2>Contact</h2>
+<p>Questions or data requests: <a href="mailto:josephlane7@gmail.com">josephlane7@gmail.com</a></p>
+
+</body>
+</html>
